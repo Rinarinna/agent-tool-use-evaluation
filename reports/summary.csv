@@ -1,0 +1,5 @@
+group,passed,answer,tools,evidence,within_budget,count,failures
+All,0.583333,0.833333,0.833333,0.916667,0.916667,12,"T02,T04,T06,T11,T12"
+Arithmetic,0.75,0.75,1,1,1,4,T06
+Lookup,0.5,1,0.75,0.75,0.75,4,"T02,T04"
+Multi-step,0.5,0.75,0.75,1,1,4,"T11,T12"
