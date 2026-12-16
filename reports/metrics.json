@@ -1,0 +1,42 @@
+[
+  {
+    "group": "All",
+    "passed": 0.583333,
+    "answer": 0.833333,
+    "tools": 0.833333,
+    "evidence": 0.916667,
+    "within_budget": 0.916667,
+    "count": 12,
+    "failures": "T02,T04,T06,T11,T12"
+  },
+  {
+    "group": "Arithmetic",
+    "passed": 0.75,
+    "answer": 0.75,
+    "tools": 1,
+    "evidence": 1,
+    "within_budget": 1,
+    "count": 4,
+    "failures": "T06"
+  },
+  {
+    "group": "Lookup",
+    "passed": 0.5,
+    "answer": 1,
+    "tools": 0.75,
+    "evidence": 0.75,
+    "within_budget": 0.75,
+    "count": 4,
+    "failures": "T02,T04"
+  },
+  {
+    "group": "Multi-step",
+    "passed": 0.5,
+    "answer": 0.75,
+    "tools": 0.75,
+    "evidence": 1,
+    "within_budget": 1,
+    "count": 4,
+    "failures": "T11,T12"
+  }
+]
