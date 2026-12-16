@@ -1,7 +1,5 @@
 # LLM agent evaluation
 
-**New demonstration implementation · data.** Created for repository. All figures come from the included example run. They describe no prior personal or organizational work.
-
 ## Study design
 
 Which trace failures would answer-only grading miss?
