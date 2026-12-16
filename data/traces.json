@@ -1,0 +1,233 @@
+[
+  {
+    "id": "T01",
+    "group": "Lookup",
+    "prompt": "Color of tile A",
+    "expected": "blue",
+    "answer": "blue",
+    "required": [
+      "lookup"
+    ],
+    "calls": [
+      "lookup"
+    ],
+    "evidence": [
+      "item-1"
+    ],
+    "citations": [
+      "item-1"
+    ],
+    "budget": 1
+  },
+  {
+    "id": "T02",
+    "group": "Lookup",
+    "prompt": "Size of tile B",
+    "expected": "small",
+    "answer": "small",
+    "required": [
+      "lookup"
+    ],
+    "calls": [
+      "lookup"
+    ],
+    "evidence": [
+      "item-2"
+    ],
+    "citations": [],
+    "budget": 1
+  },
+  {
+    "id": "T03",
+    "group": "Lookup",
+    "prompt": "Shape of tile C",
+    "expected": "round",
+    "answer": "round",
+    "required": [
+      "lookup"
+    ],
+    "calls": [
+      "lookup"
+    ],
+    "evidence": [
+      "item-3"
+    ],
+    "citations": [
+      "item-3"
+    ],
+    "budget": 1
+  },
+  {
+    "id": "T04",
+    "group": "Lookup",
+    "prompt": "Color of tile D",
+    "expected": "green",
+    "answer": "green",
+    "required": [
+      "lookup"
+    ],
+    "calls": [
+      "lookup",
+      "lookup"
+    ],
+    "evidence": [
+      "item-4"
+    ],
+    "citations": [
+      "item-4"
+    ],
+    "budget": 1
+  },
+  {
+    "id": "T05",
+    "group": "Arithmetic",
+    "prompt": "12 + 5",
+    "expected": "17",
+    "answer": "17",
+    "required": [
+      "calculate"
+    ],
+    "calls": [
+      "calculate"
+    ],
+    "evidence": [],
+    "citations": [],
+    "budget": 1
+  },
+  {
+    "id": "T06",
+    "group": "Arithmetic",
+    "prompt": "9 * 6",
+    "expected": "54",
+    "answer": "0",
+    "required": [
+      "calculate"
+    ],
+    "calls": [
+      "calculate"
+    ],
+    "evidence": [],
+    "citations": [],
+    "budget": 1
+  },
+  {
+    "id": "T07",
+    "group": "Arithmetic",
+    "prompt": "8 - 3",
+    "expected": "5",
+    "answer": "5",
+    "required": [
+      "calculate"
+    ],
+    "calls": [
+      "calculate"
+    ],
+    "evidence": [],
+    "citations": [],
+    "budget": 1
+  },
+  {
+    "id": "T08",
+    "group": "Arithmetic",
+    "prompt": "18 / 3",
+    "expected": "6",
+    "answer": "6",
+    "required": [
+      "calculate"
+    ],
+    "calls": [
+      "calculate"
+    ],
+    "evidence": [],
+    "citations": [],
+    "budget": 1
+  },
+  {
+    "id": "T09",
+    "group": "Multi-step",
+    "prompt": "Twice stock A (4)",
+    "expected": "8",
+    "answer": "8",
+    "required": [
+      "lookup",
+      "calculate"
+    ],
+    "calls": [
+      "lookup",
+      "calculate"
+    ],
+    "evidence": [
+      "item-9"
+    ],
+    "citations": [
+      "item-9"
+    ],
+    "budget": 2
+  },
+  {
+    "id": "T10",
+    "group": "Multi-step",
+    "prompt": "Half stock B (6)",
+    "expected": "3",
+    "answer": "3",
+    "required": [
+      "lookup",
+      "calculate"
+    ],
+    "calls": [
+      "lookup",
+      "calculate"
+    ],
+    "evidence": [
+      "item-10"
+    ],
+    "citations": [
+      "item-10"
+    ],
+    "budget": 2
+  },
+  {
+    "id": "T11",
+    "group": "Multi-step",
+    "prompt": "Stock C (5) plus 2",
+    "expected": "7",
+    "answer": "7",
+    "required": [
+      "lookup",
+      "calculate"
+    ],
+    "calls": [
+      "calculate",
+      "lookup"
+    ],
+    "evidence": [
+      "item-11"
+    ],
+    "citations": [
+      "item-11"
+    ],
+    "budget": 2
+  },
+  {
+    "id": "T12",
+    "group": "Multi-step",
+    "prompt": "Stock D (8) minus 2",
+    "expected": "6",
+    "answer": "0",
+    "required": [
+      "lookup",
+      "calculate"
+    ],
+    "calls": [
+      "lookup",
+      "calculate"
+    ],
+    "evidence": [
+      "item-12"
+    ],
+    "citations": [
+      "item-12"
+    ],
+    "budget": 2
+  }
+]
